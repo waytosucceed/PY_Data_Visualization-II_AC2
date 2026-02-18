@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python -Activities</title>
+    <link rel="icon" type="image/x-icon" href="Logo_last.png" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <style>
+        .output-image {
+            display: none;
+            margin-top: 20px;
+            width: 70%;
+            border: 2px solid #ccc;
+        }
+
+        #toggleBtn {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-bottom: 20px;
+        }
+    </style>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+
+    <div style="display: flex;font-size: 1.8rem;">
+        <div style="width: 50%;">
+            <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">
+        <a href="https://colab.research.google.com/drive/1pmvKFhBF68dijivV_CP4DWx72ndBQEwr?usp=sharing" target="_blank" class="button">👉🏽 Open Template</a>
+    </p>
+        </div>
+        <div style="width: 50%;">
+            <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">
+         <a href="https://github.com/WayToSucceed-Coding/student_gaming_habits.git" target="_blank" class="button">👉🏽 Data set</a>
+    </p>
+        </div>
+    </div>
+
+    
+   
+    <main style="width: 90%;">
+        <section id="activity1">
+            <h2>Activity:</h2>
+            <p>
+                Now it's your turn to become a data detective! You'll practice everything we learned today by creating your own visualizations and discovering patterns in the gaming dataset.
+            </p>
+
+            <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                   Task 1: Upload the Dataset
+                </b>
+                <ol style="font-size: 1.4rem;">
+                    <li>
+                        Click the folder icon on the left sidebar of Google Colab
+    <br><img width="45%" src="./images/Image_26.png" alt="">                       
+                    </li>
+                    <br><li>
+                        Click the upload icon ⬆️ (upload to session storage)
+                        <br><img width="35%" src="./images/Image_27.jpg" alt="">
+                    </li>
+                   <br> <li>
+                        Select student_gaming_habits.csv from your computer
+                        <br><img width="60%" src="./images/Image_28.png" alt="">
+                    </li>
+                   <br> <li>
+                        Click "Open" and wait for the upload to complete
+
+                    </li>
+                </ol>
+            </p>
+           
+            <p>
+                <b style="color: blueviolet;">Task 2: Setup – Import Required Libraries</b>
+                <br><b>Step 1:</b> Import the <b>pandas</b> library and give it the nickname <b>pd</b>.
+<br><b>Step 2:</b> Import the <b>seaborn</b> library and give it the nickname <b>sns</b>.
+<br><b>Step 3:</b> Import the <b>pyplot module</b> from the <b>matplotlib</b> library and give it the nickname <b>plt</b>.
+                <div style="justify-content: center; display: flex; "> <img width="35%" src="./images/Image_29.png" alt=""></div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Task 3: Understanding the Data – Load and Preview the Dataset</b>
+                <br><b>Step 1:</b> Read the <b>student_gaming_habits.csv</b> file using the <b>read_csv()</b> function and store it in a DataFrame named <b>df</b>.
+<br><b>Step 2:</b> Display the first few rows of the dataset using the <b>head()</b> method.
+                <div style="justify-content: center; display: flex; "> <img width="50%" src="./images/Image_30.png" alt=""></div>
+                <br><div style="justify-content: center; display: flex; "> <img width="85%" src="./images/Image_31.png" alt=""></div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Task 4: Setup – Prepare the Visualization Environment</b>
+                <br>Step 1: Use the <b>set_theme()</b> function from the Seaborn library.
+<br><b>Step 2:</b> Set the style parameter to <b>whitegrid</b>.
+<br><b>Step 3:</b> Observe how this theme affects all future plots.
+
+                <div style="justify-content: center; display: flex; "> <img width="35%" src="./images/Image_32.png" alt=""></div>
+            </p>
+            
+            <p>
+                <b style="color: blueviolet;">Task 5: Investigation – Do Gaming Preferences Change With Age?</b>
+                <br><b>Investigation Goal:</b> Compare game genre preferences across different age groups.
+<br><b>Step 1:</b> Use the <b>countplot()</b> function from the Seaborn library.
+<br><b>Step 2:</b> Set <b>favorite_game_genre</b> as the x-axis variable.
+<br><b>Step 3:</b> Use <b>age</b> as the hue parameter.
+<br><b>Step 4:</b> Choose a suitable color palette(For example: Set2).
+<br><b>Step 5:</b> Add a title and axis labels using pyplot functions(<b>title(), xlabel(), and ylabel()</b>).
+<br><b>Step 6:</b> Display the plot using <b>show()</b> function from matplotlib.pyplot.
+            </p>
+            <p>
+               
+                 <div style="justify-content: center; display: flex; "> <img width="60%" src="./images/Image_33.png" alt=""></div>
+            </p>
+          
+
+            <p>
+                <b style="color: blueviolet;">Task 6: Investigation – Does Gaming Time Affect Math Performance?</b>
+                <br><b>Investigation Goal:</b> Examine the relationship between gaming hours and math scores.
+<br><b>Step 1:</b> Use the <b>regplot()</b> function from the Seaborn library.
+<br><b>Step 2:</b> Set <b>gaming_hours_per_week</b> as the x-axis variable.
+<br><b>Step 3:</b> Set <b>math_score</b> as the y-axis variable.
+<br><b>Step 4:</b> Make the points semi-transparent using the <b>scatter_kws</b> parameter.
+<br><b>Step 5:</b> Add a title and axis labels using pyplot functions(<b>title(), xlabel(), and ylabel()</b>).
+<br><b>Step 6:</b> Display the plot using the <b>show()</b> function from matplotlib.pyplot.
+<div style="justify-content: center; display: flex; "> <img width="70%" src="./images/Image_34.png" alt=""></div>
+            </p>
+            
+            
+            <p>
+                <b style="color: blueviolet;">Task 7: Investigation – Do Certain Game Genres Improve Problem-Solving Skills?</b>
+                <br><b>Investigation Goal:</b> Compare average problem-solving scores across game genres and genders.
+<br><b>Step 1:</b> Use the <b>barplot()</b> function from the Seaborn library.
+<br><b>Step 2:</b> Set <b>favorite_game_genre</b> as the x-axis variable.
+<br><b>Step 3:</b> Set <b>problem_solving_score</b> as the y-axis variable.
+<br><b>Step 4:</b> Use <b>gender</b> as the <b>hue</b> parameter.
+<br><b>Step 4:</b> Choose a suitable color palette(For example: Set3).
+<br><b>Step 5:</b> Rotate x-axis labels usin <b>xticks()</b> function of matplotlib.pyplot.
+<br><b>Step 6:</b> Add a title and axis labels using pyplot functions(<b>title(), xlabel(), and ylabel()</b>).
+<br><b>Step 7:</b> Display the plot using the <b>show()</b> function from matplotlib.pyplot.
+                <div style="justify-content: center; display: flex; "> <img width="70%" src="./images/Image_35.png" alt=""></div>
+            </p>
+
+            <p>
+                <b style="color: blueviolet;">Task 8: Investigation – How Does Multiplayer Gaming Affect Social Skills?</b>
+               <br><b>Investigation Goal:</b> Compare the distribution of social skills scores between multiplayer and solo gamers.
+<br><b>Step 1:</b> Use the <b>boxplot()</b> function from the Seaborn library.
+<br><b>Step 2:</b> Set <b>plays_multiplayer</b> as the x-axis variable.
+<br><b>Step 3:</b> Set <b>social_skills_score</b> as the y-axis variable.
+<br><b>Step 4:</b> Choose a suitable color palette.
+<br><b>Step 5:</b> Add a title and axis labels using pyplot functions(<b>title(), xlabel(), and ylabel()</b>).
+<br><b>Step 6:</b> Display the plot using the <b>show()</b> function from matplotlib.pyplot.
+                <div style="justify-content: center; display: flex; "> <img width="70%" src="./images/Image_36.png" alt=""></div>
+            </p>
+
+            <p>
+                <b style="color: blueviolet;">Task 9: Investigation – How Are Gaming Hours Distributed?</b>
+                <br><b>Investigation Goal:</b> Understand the overall distribution and spread of gaming hours.
+<br><b>Step 1:</b> Use the <b>histplot()</b> function from the Seaborn library.
+<br><b>Step 2:</b> Set <b>gaming_hours_per_week</b> as the x-axis variable.
+<br><b>Step 3:</b> Enable the <b>kde</b> parameter to show the smooth distribution curve.
+<br><b>Step 4:</b> Set an appropriate number of <b>bins</b>.
+<br><b>Step 5:</b> Add a title and axis labels using pyplot functions(<b>title(), xlabel(), and ylabel()</b>).
+<br><b>Step 6:</b> Display the plot using the <b>show()</b> function from matplotlib.pyplot.
+                <div style="justify-content: center; display: flex; "> <img width="60%" src="./images/Image_37.png" alt=""></div>
+            </p>
+
+            <p>
+                <b style="color: blueviolet;">Task 10: Investigation – How Do All Numerical Variables Relate to Each Other?</b>
+                <br><b>Investigation Goal:</b> Identify relationships between multiple numerical variables at once.
+<br><b>Step 1:</b> Create a list named <b>numeric_cols</b> that contains the names of all numerical columns you want to analyze.
+<br><b>Step 2:</b> Select only these numerical columns from the DataFrame using <b>df[numeric_cols]</b> and store the result in a new DataFrame named <b>numeric_df</b>.
+<br><b>Step 3:</b> Use the <b>corr()</b> method on <b>numeric_df</b> to calculate the correlation matrix and store it in a variable named <b>correlation_matrix</b>.
+<br><b>Step 4:</b> Create a new figure using the <b>figure()</b> function from matplotlib.pyplot and set an appropriate figure size for readability.
+<br><b>Step 5:</b> Use the <b>heatmap()</b> function from the Seaborn library with <b>correlation_matrix</b> as the data source.
+<br><b>Step 6:</b> Set <b>annot=True</b> to display the correlation values inside each cell.
+<br><b>Step 7:</b> Set the <b>cmap</b> parameter to "coolwarm" to use a diverging color scheme.
+<br><b>Step 8:</b> Set the <b>center</b> parameter to <b>0</b> so that zero correlation is represented by the neutral color.
+<br><b>Step 9:</b> Set <b>square=True</b> to make each heatmap cell square-shaped for better readability.
+<br><b>Step 10:</b> Set the <b>linewidths</b> parameter to <b>1</b> to add visible separation lines between cells.
+<br><b>Step 11:</b> Set the <b>fmt</b> parameter to <b>".2f"</b> to display correlation values rounded to two decimal places.
+<br><b>Step 12:</b> Add a title and axis labels using pyplot functions(<b>title(), xlabel(), and ylabel()</b>).
+<br><b>Step 13:</b> Display the heatmap using the <b>show()</b> function from matplotlib.pyplot.
+                <div style="justify-content: center; display: flex; "> <img width="60%" src="./images/Image_38.png" alt=""></div>
+                <br><div style="justify-content: center; display: flex; "> <img width="60%" src="./images/Image_39.png" alt=""></div>
+            </p>
+
+            <p>
+                <b style="color: blueviolet;">Task 11: Investigation – How Does Gaming Time Relate to Different Academic Skills?</b>
+                <br><b>Investigation Goal:</b> Compare multiple relationships involving gaming hours in one view.
+<br><b>Step 1:</b> Create a new figure using the <b>figure()</b> function from the matplotlib.pyplot and set the <b>figsize</b> to (14, 10).
+<br><b>Step 2:</b> Create the first subplot by calling the <b>subplot()</b> function of matplotlib.pyplot.
+<br>In this subplot, use the <b>regplot()</b> function from the Seaborn library to create a regression plot with:
+                
+            </p>
+            <ul>
+                <li><b>gaming_hours_per_week</b> on the x-axis</li>
+<li><b>math_score</b> on the y-axis</li>
+            </ul>
+
+            <p>
+                 Add a title and axis labels using pyplot functions(<b>title(), xlabel(), and ylabel()</b>)
+<br><b>Step 3:</b> Create the second subplot by calling the <b>subplot()</b> function of matplotlib.pyplot.
+<br>In this subplot, use the <b>regplot()</b> function from the Seaborn library with:
+            </p>
+            <ul>
+                <li><b>gaming_hours_per_week</b> on the x-axis</li>
+<li><b>reading_score</b> on the y-axis</li>
+            </ul>
+
+            <p>
+                Add a title and axis labels using pyplot functions(<b>title(), xlabel(), and ylabel()</b>)
+<br><b>Step 4:</b> Create the third subplot by calling the <b>subplot()</b> function of matplotlib.pyplot.
+<br>In this subplot, use the <b>regplot()</b> function from the Seaborn library with:
+            </p>
+            <ul>
+                <li><b>gaming_hours_per_week</b> on the x-axis</li>
+<li><b>problem_solving_score</b> on the y-axis</li>
+            </ul>
+            <p>
+                Add a title and axis labels using pyplot functions(<b>title(), xlabel(), and ylabel()</b>)
+<br><b>Step 5:</b> Create the fourth subplot by calling the <b>subplot()</b> function of matplotlib.pyplot.
+<br>In this subplot, use the <b>regplot()</b> function from the Seaborn library with:
+            </p>
+            <ul>
+                <li><b>gaming_hours_per_week</b> on the x-axis</li>
+<li><b>creativity_score</b> on the y-axis</li>
+            </ul>
+            <p>
+                Add a title and axis labels using pyplot functions(<b>title(), xlabel(), and ylabel()</b>)
+
+<br><b>Step 6:</b> Use the <b>tight_layout()</b> function from matplotlib.pyplot to adjust spacing between subplots.
+<br><b>Step 7:</b> Display all four subplots together using the <b>show()</b> function from the matplotlib.pyplot.
+            </p>
+
+
+           <div style="justify-content: center; display: flex; "> <img width="70%" src="./images/Image_40.png" alt=""></div>
+            <br><br>
+
+        </section>
+    </main>
+
+
+
+
+    <br>
+
+    <button class="challenge-btn" onclick="window.location.href='challenges.html'">Challenges</button>
+    <br> <br>
+    <script>
+        //  const toggleBtn = document.getElementById('toggleBtn');
+        //     const outputImage = document.getElementById('outputImage');
+
+        //     toggleBtn.addEventListener('click', () => {
+        //         const isVisible = outputImage.style.display === 'block';
+        //         outputImage.style.display = isVisible ? 'none' : 'block';
+        //         toggleBtn.textContent = isVisible ? 'Show Output' : 'Hide Output';
+        //     });
+
+
+        const toggleBtn = document.getElementById('toggleBtn');
+        const images = document.querySelectorAll('.output-image');
+
+        toggleBtn.addEventListener('click', () => {
+            const isVisible = images[0].style.display === 'block';
+
+            images.forEach(img => {
+                img.style.display = isVisible ? 'none' : 'block';
+            });
+
+            toggleBtn.textContent = isVisible ? 'Show Output' : 'Hide Output';
+        });
+
+
+        document.getElementById('show-answer-btn1').addEventListener('click', function () {
+            var img1 = document.getElementById('answer-img1');
+
+            if (img1.style.display === 'none' || img1.style.display === '') {
+                img1.style.display = 'block';
+                // img3.style.display = 'block'; // Show answer-img3 as well
+                this.textContent = 'Hide Answer';
+            } else {
+                img1.style.display = 'none';
+                // img3.style.display = 'none'; // Hide answer-img3 as well
+                this.textContent = 'Show Answer';
+            }
+        });
+        // document.addEventListener('DOMContentLoaded', function () {
+        //     for (let i = 1; i <= 1; i++) {
+        //         const showAnswerBtn = document.getElementById('show-answer-btn' + i);
+        //         const img = document.getElementById('answer-img' + i);
+
+        //         // Create the container div
+        //         const container = document.createElement('div');
+        //         container.classList.add('image-container');
+        //         img.parentNode.insertBefore(container, img);
+        //         container.appendChild(img);
+
+        //         // Create the full-screen icon
+        //         const icon = document.createElement('span');
+        //         icon.classList.add('fullscreen-icon');
+        //         icon.innerHTML = '⛶';
+        //         icon.style.color = 'white'; 
+        //         icon.style.display = 'none'; // Initially hide the icon
+        //         container.appendChild(icon);
+
+        //         // Event listener to show/hide image and icon
+        //         showAnswerBtn.addEventListener('click', function() {
+        //             if (img.style.display === 'none' || img.style.display === '') {
+        //                 img.style.display = 'block';
+        //                 icon.style.display = 'block'; // Show the icon when the image is displayed
+        //                 this.textContent = 'Hide Code';
+        //             } else {
+        //                 img.style.display = 'none';
+        //                 icon.style.display = 'none'; // Hide the icon when the image is hidden
+        //                 this.textContent = 'Show Code';
+        //             }
+        //         });
+
+        //         // Add full-screen functionality
+        //         icon.addEventListener('click', function () {
+        //             openFullscreen(img.src);
+        //         });
+
+        //         img.style.display = 'none'; // Initially hide the image
+        //     }
+        // });
+
+
+        // function openFullscreen(imageSrc) {
+        //     let fullScreenWindow = window.open("");
+        //     fullScreenWindow.document.write(`<img src="${imageSrc}" style="width: 100%; height: auro;">`);
+        //     fullScreenWindow.document.body.style.margin = "0";
+        //     fullScreenWindow.document.body.style.overflow = "hidden";
+        // }
+        function openFullscreen(imageSrc) {
+            let fullScreenWindow = window.open("");
+            fullScreenWindow.document.write(`
+        <img src="${imageSrc}" style="display: block; max-width: 100%; max-height: 100vh; margin: auto;">
+    `);
+            fullScreenWindow.document.body.style.margin = "0";
+        }
+
+
+
+    </script>
+
+
+</body>
+
+</html>
